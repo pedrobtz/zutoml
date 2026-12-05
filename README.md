@@ -2,6 +2,7 @@
 # zutoml
 
 <!-- badges: start -->
+[![CRAN status](https://www.r-pkg.org/badges/version/zutoml)](https://CRAN.R-project.org/package=zutoml)
 [![R-CMD-check](https://github.com/pedrobtz/zutoml/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/pedrobtz/zutoml/actions/workflows/R-CMD-check.yaml)
 [![coverage](https://raw.githubusercontent.com/pedrobtz/zutoml/gh-pages/badges/coverage.svg)](https://github.com/pedrobtz/zutoml/actions/workflows/coverage.yaml)
 <!-- badges: end -->
